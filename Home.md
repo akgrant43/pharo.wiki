@@ -9,6 +9,12 @@ Personal notes about using Pharo.
     * [[Asking the VM to print status|VMStatus]]
     * [[Ghost]]
   * [[Logging]]
+* Programming Patterns
+  * [[Loops|Loops]]
+  * [[Lazy Initialisation|LazyInitialisation]]
+* Pharo Core Library
+  * [[Announcements|Announcements]]
+  * [[Sorting|Sorting]]
 * [[Which Graphic Subsystem?|WhichGraphicSubsystem]]
 * [[The Pharo Virtual Machine|ThePharoVirtualMachine]]
   * [[VM Documentation|VMDocumentation]]
