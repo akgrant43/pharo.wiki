@@ -3,6 +3,11 @@ Welcome to the akgrant43/pharo wiki!
 Personal notes about using Pharo.
 
 * [[Using Pharo|UsingPharo]]
+  * [[Themes]]
+  * [[Undeclared]]
+  * [[Debugging]]
+    * [[Asking the VM to print status|VMStatus]]
+    * [[Ghost]]
 * [[Which Graphic Subsystem?|WhichGraphicSubsystem]]
 * [[The Pharo Virtual Machine|ThePharoVirtualMachine]]
   * [[VM Documentation|VMDocumentation]]
