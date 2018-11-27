@@ -2,6 +2,7 @@ Welcome to the akgrant43/pharo wiki!
 
 Personal notes about using Pharo.
 
+* [[Using Pharo|UsingPharo]]
 * [[Which Graphic Subsystem?|WhichGraphicSubsystem]]
 * [[The Pharo Virtual Machine|ThePharoVirtualMachine]]
   * [[VM Documentation|VMDocumentation]]
