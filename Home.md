@@ -8,6 +8,7 @@ Personal notes about using Pharo.
   * [[Debugging]]
     * [[Asking the VM to print status|VMStatus]]
     * [[Ghost]]
+  * [[Logging]]
 * [[Which Graphic Subsystem?|WhichGraphicSubsystem]]
 * [[The Pharo Virtual Machine|ThePharoVirtualMachine]]
   * [[VM Documentation|VMDocumentation]]
