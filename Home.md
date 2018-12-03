@@ -22,3 +22,4 @@ Personal notes about using Pharo.
   * [[Building the VM|BuildingTheVM]]
   * [[Heartbeat vs ITimer|HeartbeatVsITimer]]
   * [[VM Simulation & Debugging|VMSimulationAndDebugging]]
+  * [[Garbage Collection|VMGarbageCollection]]
