@@ -15,7 +15,7 @@ Personal notes about using Pharo.
 * Pharo Core Library
   * [[Announcements|Announcements]]
   * [[Sorting|Sorting]]
-  * [[Unified Foreign Function Interface (UFFI)|UFFI]]
+  * [[Unified Foreign Function Interface (UFFI)|UnifiedForeignFunctionInterface]]
 * [[Which Graphic Subsystem?|WhichGraphicSubsystem]]
 * [[The Pharo Virtual Machine|ThePharoVirtualMachine]]
   * [[VM Documentation|VMDocumentation]]
