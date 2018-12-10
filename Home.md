@@ -18,7 +18,6 @@ Personal notes about using Pharo.
   * [[Unified Foreign Function Interface (UFFI)|UnifiedForeignFunctionInterface]]
 * [[Modules]]
   * [[Unicode]]
-  * [[WebBrowser]]
 * [[Which Graphic Subsystem?|WhichGraphicSubsystem]]
 * [[The Pharo Virtual Machine|ThePharoVirtualMachine]]
   * [[VM Documentation|VMDocumentation]]
