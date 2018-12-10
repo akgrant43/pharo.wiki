@@ -1,7 +1,8 @@
-Welcome to the akgrant43/pharo wiki!
+Welcome to my notes :-)
 
 Personal notes about using Pharo.
 
+* [[Other Sources|Othersources]]
 * [[Using Pharo|UsingPharo]]
   * [[Themes]]
   * [[Undeclared]]
