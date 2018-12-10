@@ -1,0 +1,27 @@
+### Books
+
+There are a number of freely available books available for download from http://files.pharo.org/books-pdfs/ including:
+
+* [Pharo By Example](http://files.pharo.org/books-pdfs/updated-pharo-by-example/)
+* [Deep Into Pharo](http://files.pharo.org/books-pdfs/deep-into-pharo/) 
+* [http://files.pharo.org/books-pdfs/spec/ Spec]
+* [http://files.pharo.org/books-pdfs/numerical-methods/ Numerical Methods]
+* [http://files.pharo.org/books-pdfs/entreprise-pharo/ Enterprise Pharo]
+* [http://files.pharo.org/books-pdfs/booklet-Smacc/ Smacc]
+* [http://files.pharo.org/books-pdfs/booklet-Glorp/ Glorp]
+* [http://files.pharo.org/books-pdfs/tinyblog-tutorial/ TinyBlog Tutorial]
+* [http://files.pharo.org/books-pdfs/booklet-Reddit/ Reddit]
+
+### Other Websites / Wikis
+
+;[https://squarebracketassociates.github.io/PharoWiki/ SquareBrackets Pharo Wiki]
+:Source: https://github.com/SquareBracketAssociates/PharoWiki
+:Submission via pull requests
+;[http://wiki.astares.com/pharo Torsten's Wiki]
+:Great for links for earlier versions, etc.
+
+
+### Old
+
+;[http://pharo.gemtalksystems.com/book Pharo - the collaborActive book]
+:As of April 2017 this site is getting old now, and showing signs of a lack of love, e.g. many of the images don't display, no recent updates, etc.  I'm copying parts that I find useful into this web site in case it disappears altogether.
