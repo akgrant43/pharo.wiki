@@ -12,7 +12,7 @@ Where the initialisation method naming follows one of:
 <dt>initialX</dt>
 <dd>expected to change value during the lifetime of the object</dd>
 <dt>defaultX</dt>
-<dd>have an optional value provided at creation, then be static</dd?
+<dd>have an optional value provided at creation, then be static</dd>
 <dt>calculateX</dt>
 <dd>always be calculated (ie, an instvar used to cache expensive results used</dd>
 </dl>
