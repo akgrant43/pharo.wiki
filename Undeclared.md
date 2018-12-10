@@ -1,3 +1,13 @@
+### Inspecting Undeclared References
+
+The following opens a browser on each Undeclared Reference (which can mean a lot of windows being opened):
+
+```smalltalk
+SystemNavigation default browseUndeclaredReferences.
+```
+
+### Theory
+
 Thanks to Eliot for this explanation on how to manage Undeclared variables:
 
 Cleaning Undeclared arbitrarily is a very bad idea.  Undeclared is where we can find and eliminate Undeclared variables.  Just eliminating them from Undeclared does not solve the problem.  The variables are still referenced in coded.  But when one removes them from Undeclared they become harder to find.
