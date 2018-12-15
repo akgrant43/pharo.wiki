@@ -4,13 +4,15 @@ There are a number of freely available books available for download from http://
 
 * [Pharo By Example](http://files.pharo.org/books-pdfs/updated-pharo-by-example/)
 * [Deep Into Pharo](http://files.pharo.org/books-pdfs/deep-into-pharo/) 
-* [http://files.pharo.org/books-pdfs/spec/ Spec]
-* [http://files.pharo.org/books-pdfs/numerical-methods/ Numerical Methods]
+* [Spec](http://files.pharo.org/books-pdfs/spec/)
+  * [Spec Tutorial (same as above, different link)](http://books.pharo.org/spec-tutorial/)
+* [Numerical Methods](http://files.pharo.org/books-pdfs/numerical-methods/)
 * [http://files.pharo.org/books-pdfs/entreprise-pharo/ Enterprise Pharo]
 * [http://files.pharo.org/books-pdfs/booklet-Smacc/ Smacc]
 * [http://files.pharo.org/books-pdfs/booklet-Glorp/ Glorp]
 * [http://files.pharo.org/books-pdfs/tinyblog-tutorial/ TinyBlog Tutorial]
 * [http://files.pharo.org/books-pdfs/booklet-Reddit/ Reddit]
+* [Agile Visualisation](http://agilevisualization.com/)
 
 ### Other Websites / Wikis
 
