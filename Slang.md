@@ -1,0 +1,1 @@
+The VM is largely written in Smalltalk, and can be run as a simulation in Squeak.  The subset of Smalltalk that can be translated is commonly referred to as 'Slang'.
