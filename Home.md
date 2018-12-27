@@ -27,3 +27,5 @@ Personal notes about using Pharo.
   * [[Heartbeat vs ITimer|HeartbeatVsITimer]]
   * [[VM Simulation & Debugging|VMSimulationAndDebugging]]
   * [[Garbage Collection|VMGarbageCollection]]
+  * [[Slang]]
+  * [[Plugin Development]]
