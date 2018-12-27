@@ -14,6 +14,7 @@ There are a number of freely available books available for download from http://
 * [http://files.pharo.org/books-pdfs/booklet-Reddit/ Reddit]
 * [Agile Visualisation](http://agilevisualization.com/)
 
+
 ### Other Websites / Wikis
 
 ;[https://squarebracketassociates.github.io/PharoWiki/ SquareBrackets Pharo Wiki]
@@ -21,6 +22,11 @@ There are a number of freely available books available for download from http://
 :Submission via pull requests
 ;[http://wiki.astares.com/pharo Torsten's Wiki]
 :Great for links for earlier versions, etc.
+
+
+### The OpenSmalltalk Virtual Machine
+
+See [[VMDocumentation]].
 
 
 ### Old
