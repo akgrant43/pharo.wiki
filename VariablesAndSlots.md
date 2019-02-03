@@ -1,0 +1,1 @@
+Slots white paper?: https://rmod.inria.fr/archives/papers/Verw11a-OOSPLA11-FlexibleObjectLayouts.pdf
