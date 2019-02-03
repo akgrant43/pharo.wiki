@@ -10,6 +10,8 @@ Personal notes about using Pharo.
     * [[Asking the VM to print status|VMStatus]]
     * [[Ghost]]
   * [[Logging]]
+* Pharo Basics
+  * [[Variables and Slots|VariablesAndSlots]]
 * Programming Patterns
   * [[Loops|Loops]]
   * [[Lazy Initialisation|LazyInitialisation]]
