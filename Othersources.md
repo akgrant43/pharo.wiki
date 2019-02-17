@@ -7,13 +7,14 @@ There are a number of freely available books available for download from http://
 * [Spec](http://files.pharo.org/books-pdfs/spec/)
   * [Spec Tutorial (same as above, different link)](http://books.pharo.org/spec-tutorial/)
 * [Numerical Methods](http://files.pharo.org/books-pdfs/numerical-methods/)
-* [http://files.pharo.org/books-pdfs/entreprise-pharo/ Enterprise Pharo]
-* [http://files.pharo.org/books-pdfs/booklet-Smacc/ Smacc]
-* [http://files.pharo.org/books-pdfs/booklet-Glorp/ Glorp]
-* [http://files.pharo.org/books-pdfs/tinyblog-tutorial/ TinyBlog Tutorial]
-* [http://files.pharo.org/books-pdfs/booklet-Reddit/ Reddit]
+* [Enterprise Pharo](http://files.pharo.org/books-pdfs/entreprise-pharo/)
+* [Smacc](http://files.pharo.org/books-pdfs/booklet-Smacc/)
+* [Glorp](http://files.pharo.org/books-pdfs/booklet-Glorp/)
+* [TinyBlog Tutorial](http://files.pharo.org/books-pdfs/tinyblog-tutorial/)
+* [Reddit](http://files.pharo.org/books-pdfs/booklet-Reddit/)
 * [Agile Visualisation](http://agilevisualization.com/)
 * [Metacello User Guide](https://github.com/dalehenrich/metacello-work/blob/master/docs/MetacelloUserGuide.md)
+* [Clap Command Line](https://github.com/SquareBracketAssociates/Booklet-ClapCommandLine)
 
 
 ### Other Websites / Wikis
