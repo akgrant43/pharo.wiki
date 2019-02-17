@@ -13,14 +13,15 @@ There are a number of freely available books available for download from http://
 * [http://files.pharo.org/books-pdfs/tinyblog-tutorial/ TinyBlog Tutorial]
 * [http://files.pharo.org/books-pdfs/booklet-Reddit/ Reddit]
 * [Agile Visualisation](http://agilevisualization.com/)
+* [Metacello User Guide](https://github.com/dalehenrich/metacello-work/blob/master/docs/MetacelloUserGuide.md)
 
 
 ### Other Websites / Wikis
 
-;[https://squarebracketassociates.github.io/PharoWiki/ SquareBrackets Pharo Wiki]
+;[SquareBrackets Pharo Wiki](https://squarebracketassociates.github.io/PharoWiki/)
 :Source: https://github.com/SquareBracketAssociates/PharoWiki
 :Submission via pull requests
-;[http://wiki.astares.com/pharo Torsten's Wiki]
+;[Torsten's Wiki](http://wiki.astares.com/pharo)
 :Great for links for earlier versions, etc.
 
 
